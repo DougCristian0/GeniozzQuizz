@@ -1,0 +1,348 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{1C8EE5C3-D034-4D19-AF30-B9376AEA14D9}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>ProjetoDs</RootNamespace>
+    <AssemblyName>ProjetoDs</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="frmCredito.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmCredito.Designer.cs">
+      <DependentUpon>frmCredito.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmMenu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmMenu.Designer.cs">
+      <DependentUpon>frmMenu.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmQuest1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmQuest1.Designer.cs">
+      <DependentUpon>frmQuest1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmQuest10.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmQuest10.Designer.cs">
+      <DependentUpon>frmQuest10.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmQuest11.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmQuest11.Designer.cs">
+      <DependentUpon>frmQuest11.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmQuest12.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmQuest12.Designer.cs">
+      <DependentUpon>frmQuest12.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmQuest13.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmQuest13.Designer.cs">
+      <DependentUpon>frmQuest13.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmQuest14.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmQuest14.Designer.cs">
+      <DependentUpon>frmQuest14.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmQuest15.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmQuest15.Designer.cs">
+      <DependentUpon>frmQuest15.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmQuest16.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmQuest16.Designer.cs">
+      <DependentUpon>frmQuest16.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmQuest17.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmQuest17.Designer.cs">
+      <DependentUpon>frmQuest17.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmQuest18.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmQuest18.Designer.cs">
+      <DependentUpon>frmQuest18.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmQuest19.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmQuest19.Designer.cs">
+      <DependentUpon>frmQuest19.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmQuest2.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmQuest2.Designer.cs">
+      <DependentUpon>frmQuest2.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmQuest20.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmQuest20.Designer.cs">
+      <DependentUpon>frmQuest20.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmQuest21.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmQuest21.Designer.cs">
+      <DependentUpon>frmQuest21.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmQuest22.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmQuest22.Designer.cs">
+      <DependentUpon>frmQuest22.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmQuest23.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmQuest23.Designer.cs">
+      <DependentUpon>frmQuest23.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmQuest24.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmQuest24.Designer.cs">
+      <DependentUpon>frmQuest24.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmQuest25.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmQuest25.Designer.cs">
+      <DependentUpon>frmQuest25.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmQuest3.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmQuest3.Designer.cs">
+      <DependentUpon>frmQuest3.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmQuest4.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmQuest4.Designer.cs">
+      <DependentUpon>frmQuest4.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmQuest5.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmQuest5.Designer.cs">
+      <DependentUpon>frmQuest5.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmQuest6.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmQuest6.Designer.cs">
+      <DependentUpon>frmQuest6.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmQuest7.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmQuest7.Designer.cs">
+      <DependentUpon>frmQuest7.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmQuest8.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmQuest8.Designer.cs">
+      <DependentUpon>frmQuest8.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmQuest9.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmQuest9.Designer.cs">
+      <DependentUpon>frmQuest9.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="frmCredito.resx">
+      <DependentUpon>frmCredito.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmMenu.resx">
+      <DependentUpon>frmMenu.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmQuest1.resx">
+      <DependentUpon>frmQuest1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmQuest10.resx">
+      <DependentUpon>frmQuest10.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmQuest11.resx">
+      <DependentUpon>frmQuest11.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmQuest12.resx">
+      <DependentUpon>frmQuest12.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmQuest13.resx">
+      <DependentUpon>frmQuest13.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmQuest14.resx">
+      <DependentUpon>frmQuest14.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmQuest15.resx">
+      <DependentUpon>frmQuest15.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmQuest16.resx">
+      <DependentUpon>frmQuest16.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmQuest17.resx">
+      <DependentUpon>frmQuest17.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmQuest18.resx">
+      <DependentUpon>frmQuest18.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmQuest19.resx">
+      <DependentUpon>frmQuest19.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmQuest2.resx">
+      <DependentUpon>frmQuest2.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmQuest20.resx">
+      <DependentUpon>frmQuest20.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmQuest21.resx">
+      <DependentUpon>frmQuest21.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmQuest22.resx">
+      <DependentUpon>frmQuest22.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmQuest23.resx">
+      <DependentUpon>frmQuest23.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmQuest24.resx">
+      <DependentUpon>frmQuest24.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmQuest25.resx">
+      <DependentUpon>frmQuest25.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmQuest3.resx">
+      <DependentUpon>frmQuest3.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmQuest4.resx">
+      <DependentUpon>frmQuest4.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmQuest5.resx">
+      <DependentUpon>frmQuest5.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmQuest6.resx">
+      <DependentUpon>frmQuest6.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmQuest7.resx">
+      <DependentUpon>frmQuest7.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmQuest8.resx">
+      <DependentUpon>frmQuest8.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmQuest9.resx">
+      <DependentUpon>frmQuest9.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\csp.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\etec.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Tela1.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\oculto.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\nada.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\wasted.wav" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\agradecimento.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\creditos.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\menu.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\pergunta.png" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
