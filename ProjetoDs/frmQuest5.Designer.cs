@@ -28,6 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(frmQuest5));
             this.pbxEtec = new System.Windows.Forms.PictureBox();
             this.pbxCps = new System.Windows.Forms.PictureBox();
             this.btnD = new System.Windows.Forms.Button();
@@ -90,7 +91,7 @@
             this.btnC.Name = "btnC";
             this.btnC.Size = new System.Drawing.Size(375, 89);
             this.btnC.TabIndex = 13;
-            this.btnC.Text = "button4";
+            this.btnC.Text = "Gustavo, Isaac e Caio";
             this.btnC.UseVisualStyleBackColor = false;
             this.btnC.Click += new System.EventHandler(this.btnC_Click);
             // 
@@ -167,6 +168,7 @@
             this.Controls.Add(this.pbxEtec);
             this.Controls.Add(this.pbxCps);
             this.DoubleBuffered = true;
+            this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));
             this.Margin = new System.Windows.Forms.Padding(2);
             this.Name = "frmQuest5";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;

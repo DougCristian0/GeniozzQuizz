@@ -28,6 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(frmQuest6));
             this.pbxEtec = new System.Windows.Forms.PictureBox();
             this.pbxCps = new System.Windows.Forms.PictureBox();
             this.btnD = new System.Windows.Forms.Button();
@@ -168,6 +169,7 @@
             this.Controls.Add(this.pbxCps);
             this.Cursor = System.Windows.Forms.Cursors.Default;
             this.DoubleBuffered = true;
+            this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));
             this.Margin = new System.Windows.Forms.Padding(2);
             this.Name = "frmQuest6";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
